@@ -1,0 +1,150 @@
+# AI Tools Update Aggregator - Enhanced Configuration for Content Aggregation MVP
+
+feeds:
+  openai:
+    name: "OpenAI"
+    url: "https://openai.com/news/rss.xml"
+    type: "rss"
+    description: "OpenAI official news and updates"
+    priority: "high"
+  
+  cursor:
+    name: "Cursor"
+    url: "https://cursor.sh/rss.xml"
+    type: "rss"
+    description: "Cursor AI editor blog updates"
+    priority: "high"
+
+# Content Filtering Configuration
+filtering:
+  time_range_days: 14  # Last 2 weeks
+  max_items_per_feed: 50  # Prevent overwhelming processing
+  min_content_length: 100  # Skip very short content
+  quality_threshold: 0.6  # Content extraction quality gate (0-1)
+
+# Web Scraping Configuration
+scraping:
+  timeout_seconds: 30
+  retry_attempts: 3
+  delay_between_requests: 1.0  # Be respectful to servers
+  user_agent: "AI-Tools-Aggregator-MVP/2.0 (Content-Research)"
+  content_extractors:
+    - "article"
+    - ".post-content"
+    - ".entry-content" 
+    - "main"
+    - ".content"
+
+# User Relevancy Classification
+relevancy:
+  target_user_profile: "Regular product users seeking actionable updates about features, releases, and changes"
+  
+  high_relevancy_keywords:
+    - "new feature"
+    - "release"
+    - "launch"
+    - "update"
+    - "improvement"
+    - "integration"
+    - "available"
+    - "beta"
+    - "preview"
+  
+  low_relevancy_keywords:
+    - "research"
+    - "academic"
+    - "policy"
+    - "regulation"
+    - "funding"
+    - "investment"
+    - "partnership"
+    - "hiring"
+  
+  confidence_threshold: 0.7  # Minimum confidence for inclusion
+
+# Content Grouping Categories
+grouping:
+  categories:
+    new_features:
+      name: "New Features"
+      description: "Feature announcements and new capabilities"
+      keywords: ["feature", "capability", "tool", "function"]
+    
+    product_releases:
+      name: "Product Releases"
+      description: "Version releases and new products"
+      keywords: ["release", "version", "launch", "product"]
+    
+    major_changes:
+      name: "Major Changes"
+      description: "Breaking changes, deprecations, migrations"
+      keywords: ["breaking", "deprecation", "migration", "change"]
+    
+    improvements:
+      name: "Improvements"
+      description: "Performance, UI, UX enhancements"
+      keywords: ["improvement", "enhancement", "performance", "speed"]
+
+# Multi-Format Summarization
+summarization:
+  formats:
+    bullet_digest:
+      name: "Bullet Point Digest"
+      description: "Actionable bullet points organized by category"
+      max_words: 300
+      style: "concise"
+    
+    executive_summary:
+      name: "Executive Summary"
+      description: "Narrative overview with key highlights"
+      max_words: 500
+      style: "narrative"
+    
+    feature_timeline:
+      name: "Feature Timeline"
+      description: "Chronological feature release timeline"
+      max_words: 400
+      style: "chronological"
+    
+    impact_assessment:
+      name: "Impact Assessment"
+      description: "User impact analysis with priority rankings"
+      max_words: 450
+      style: "analytical"
+
+# OpenAI API Configuration
+openai_api:
+  model: "gpt-4o-mini"  # Cost-effective for classification and summarization
+  max_tokens: 1000  # Increased for longer summaries
+  temperature: 0.1  # Low for consistent classification
+  batch_size: 5  # Process items in small batches
+
+# Processing Configuration
+processing:
+  max_content_length: 10000  # Increased for full articles
+  enable_content_caching: true
+  enable_format_comparison: true
+  save_intermediate_outputs: true
+
+# Quality Metrics
+quality:
+  extraction_success_threshold: 0.85  # 85% successful extractions
+  relevancy_accuracy_threshold: 0.80  # 80% relevancy accuracy
+  processing_time_limit_minutes: 10  # Under 10 minutes processing
+  cost_limit_dollars: 0.50  # Under $0.50 per summary
+
+# Output Configuration
+directories:
+  cache: "./cache"
+  logs: "./logs"
+  outputs: "./outputs"
+  raw_feeds: "./raw_feeds"
+  scraped_content: "./scraped_content"
+  summaries: "./summaries"
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  enable_detailed_processing: true
+  save_classification_reasoning: true
+  track_format_performance: true

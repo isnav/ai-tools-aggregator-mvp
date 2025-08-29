@@ -1,0 +1,40 @@
+# AI Tools Update Aggregator MVP Configuration
+
+feeds:
+  openai:
+    name: "OpenAI"
+    url: "https://openai.com/news/rss.xml"
+    type: "rss"
+    description: "OpenAI official news and updates"
+  
+  cursor:
+    name: "Cursor"
+    url: "https://cursor.sh/rss.xml"
+    type: "rss"
+    description: "Cursor AI editor blog updates"
+
+openai_api:
+  model: "gpt-4o-mini"  # Cost-effective model for classification
+  max_tokens: 500
+  temperature: 0.1  # Low temperature for consistent classification
+
+processing:
+  batch_size: 10
+  max_content_length: 5000  # Max characters to send to AI
+  min_content_length: 50    # Skip very short content
+  
+classification:
+  major_keywords: ["new feature", "major update", "release", "launch", "announcement", "model", "api"]
+  minor_keywords: ["bug fix", "patch", "improvement", "optimization", "minor"]
+
+directories:
+  cache: "./cache"
+  logs: "./logs"
+  outputs: "./outputs"
+  raw_feeds: "./raw_feeds"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file_rotation: true
+  max_file_size: "10MB"

@@ -1,0 +1,260 @@
+{
+  "verification_timestamp": "2025-08-14T14:35:46.825486",
+  "total_verification_time": 78.38594937324524,
+  "components_tested": 6,
+  "successful_components": 5,
+  "success_rate": 0.8333333333333334,
+  "overall_status": "SUCCESS",
+  "component_results": {
+    "rss_parsing": {
+      "status": "SUCCESS",
+      "total_items": 19,
+      "feeds_tested": 2,
+      "feeds_successful": 2,
+      "feed_results": {
+        "openai": {
+          "status": "SUCCESS",
+          "total_entries": 622,
+          "filtered_items": 19,
+          "time_range_days": 14,
+          "sample_items": [
+            {
+              "title": "OpenAI\u2019s letter to Governor Newsom on harmonized regulation",
+              "published": "2025-08-12T00:00:00+00:00"
+            },
+            {
+              "title": "Scaling accounting capacity with OpenAI",
+              "published": "2025-08-12T00:00:00+00:00"
+            },
+            {
+              "title": "Introducing GPT-5 for developers",
+              "published": "2025-08-07T10:00:00+00:00"
+            }
+          ]
+        },
+        "cursor": {
+          "status": "SUCCESS",
+          "total_entries": 176,
+          "filtered_items": 0,
+          "time_range_days": 14,
+          "sample_items": []
+        }
+      },
+      "time_filtering_active": true,
+      "sample_recent_items": [
+        {
+          "id": "95fd99a4a0f1",
+          "title": "OpenAI\u2019s letter to Governor Newsom on harmonized regulation",
+          "source": "OpenAI",
+          "published": "2025-08-12T00:00:00+00:00"
+        },
+        {
+          "id": "e1b11a6cbea3",
+          "title": "Scaling accounting capacity with OpenAI",
+          "source": "OpenAI",
+          "published": "2025-08-12T00:00:00+00:00"
+        },
+        {
+          "id": "0a2348fd0d37",
+          "title": "Introducing GPT-5 for developers",
+          "source": "OpenAI",
+          "published": "2025-08-07T10:00:00+00:00"
+        },
+        {
+          "id": "5eb65e60cbcc",
+          "title": "GPT-5 and the new era of work",
+          "source": "OpenAI",
+          "published": "2025-08-07T10:00:00+00:00"
+        },
+        {
+          "id": "e8db75d75c71",
+          "title": "Coding and design with GPT-5",
+          "source": "OpenAI",
+          "published": "2025-08-07T00:03:00+00:00"
+        }
+      ]
+    },
+    "content_extraction": {
+      "status": "FAILED",
+      "items_tested": 3,
+      "successful_extractions": 0,
+      "success_rate": 0.0,
+      "average_quality_score": 0.0,
+      "extraction_results": [
+        {
+          "item_id": "95fd99a4a0f1",
+          "item_title": "OpenAI\u2019s letter to Governor Newsom on harmonized regulation",
+          "url": "https://openai.com/global-affairs/letter-to-governor-newsom-on-harmonized-regulation",
+          "extraction_quality": 0.0,
+          "content_length": 0,
+          "extraction_time": 3.216472864151001,
+          "has_content": false,
+          "error_message": "Failed to fetch page"
+        },
+        {
+          "item_id": "e1b11a6cbea3",
+          "item_title": "Scaling accounting capacity with OpenAI",
+          "url": "https://openai.com/index/basis",
+          "extraction_quality": 0.0,
+          "content_length": 0,
+          "extraction_time": 3.2308168411254883,
+          "has_content": false,
+          "error_message": "Failed to fetch page"
+        },
+        {
+          "item_id": "0a2348fd0d37",
+          "item_title": "Introducing GPT-5 for developers",
+          "url": "https://openai.com/index/introducing-gpt-5-for-developers",
+          "extraction_quality": 0.0,
+          "content_length": 0,
+          "extraction_time": 3.213642120361328,
+          "has_content": false,
+          "error_message": "Failed to fetch page"
+        }
+      ],
+      "quality_threshold_met": false
+    },
+    "relevancy_classification": {
+      "status": "SUCCESS",
+      "items_classified": 5,
+      "relevancy_distribution": {
+        "irrelevant": 1,
+        "low": 2,
+        "high": 1,
+        "medium": 1
+      },
+      "average_confidence": 0.72,
+      "total_cost": 0.00072015,
+      "cost_per_item": 0.00014403000000000002,
+      "has_realistic_distribution": true,
+      "has_high_relevancy_items": true,
+      "classifications": [
+        {
+          "item_title": "OpenAI\u2019s letter to Governor Newsom on harmonized regulation",
+          "relevancy": "irrelevant",
+          "category": "other",
+          "confidence": 0.95,
+          "user_impact": "This content does not impact regular product users directly as it pertains to regulatory matters rather than product functionality or updates.",
+          "reasoning": "The content discusses a letter regarding AI regulation, which is a policy discussion and does not provide actionable updates or features for regular product users."
+        },
+        {
+          "item_title": "Scaling accounting capacity with OpenAI",
+          "relevancy": "low",
+          "category": "other",
+          "confidence": 0.4,
+          "user_impact": "Regular product users may not find this information directly useful as it pertains to a specific use case rather than new features or updates they can utilize.",
+          "reasoning": "The content discusses a specific application of OpenAI technology in the accounting sector, but it does not provide actionable updates or features relevant to regular users of AI tools. It focuses more on the benefits of a third-party application rather than direct updates from OpenAI."
+        },
+        {
+          "item_title": "Introducing GPT-5 for developers",
+          "relevancy": "high",
+          "category": "new_features",
+          "confidence": 0.95,
+          "user_impact": "Regular product users, especially developers, will benefit from improved reasoning performance and new controls, allowing them to achieve better results in coding tasks.",
+          "reasoning": "The introduction of GPT-5 in the API platform represents a significant new feature that enhances performance and provides new controls for developers, which is highly relevant for regular users looking to leverage these capabilities."
+        },
+        {
+          "item_title": "GPT-5 and the new era of work",
+          "relevancy": "low",
+          "category": "other",
+          "confidence": 0.6,
+          "user_impact": "Regular product users may not find immediate actionable insights or changes to their workflow from this content.",
+          "reasoning": "The content discusses GPT-5 in a broad context without specific details on new features, updates, or changes that would directly impact regular users. It focuses more on the implications of the model rather than actionable information."
+        },
+        {
+          "item_title": "Coding and design with GPT-5",
+          "relevancy": "medium",
+          "category": "improvements",
+          "confidence": 0.7,
+          "user_impact": "Regular product users interested in coding and design may find new ways to utilize GPT-5, but the lack of specific actionable details limits its immediate relevance.",
+          "reasoning": "The content discusses how GPT-5 enhances capabilities in coding and design, which may include improvements that some users can leverage, but it does not specify new features or major changes."
+        }
+      ]
+    },
+    "multi_format_summarization": {
+      "status": "SUCCESS",
+      "formats_generated": 4,
+      "expected_formats": 4,
+      "total_cost": 0.0009314999999999998,
+      "total_words": 862,
+      "time_period": "August 07 - August 12, 2025",
+      "source_items": 10,
+      "high_relevancy_items": 1,
+      "categories_included": [
+        "improvements",
+        "new_features"
+      ],
+      "format_results": {
+        "bullet_digest": {
+          "word_count": 75,
+          "generation_cost": 0.00013005,
+          "generation_time": 2.1104531288146973,
+          "content_preview": "## Key Updates by Category\n\n### New Features\n\u2022 **GPT-5 for Developers**: Enhanced reasoning performance and new controls are now available, allowing developers to achieve better results in coding task..."
+        },
+        "executive_summary": {
+          "word_count": 317,
+          "generation_cost": 0.00029295,
+          "generation_time": 6.713519096374512,
+          "content_preview": "## Executive Summary\n\nIn the past two weeks, significant updates have been rolled out for AI tools, particularly with the introduction of GPT-5 by OpenAI. This release is particularly noteworthy as it..."
+        },
+        "feature_timeline": {
+          "word_count": 162,
+          "generation_cost": 0.00021269999999999997,
+          "generation_time": 3.7856943607330322,
+          "content_preview": "## Feature Timeline\n\n**Date Range: October 16, 2023 - October 30, 2023**\n\n**October 30, 2023**\n- **Major Feature: Introducing GPT-5 for Developers**  \n  OpenAI has launched GPT-5 in its API platform, ..."
+        },
+        "impact_assessment": {
+          "word_count": 308,
+          "generation_cost": 0.0002958,
+          "generation_time": 7.6091389656066895,
+          "content_preview": "## Impact Assessment\n\n### High Impact Updates\n**For Developers:** Introducing GPT-5 for developers - This update is significant as it brings enhanced reasoning performance and new controls that can dr..."
+        }
+      },
+      "saved_files": [
+        "./summaries/bullet_digest_20250814_143546.md",
+        "./summaries/executive_summary_20250814_143546.md",
+        "./summaries/feature_timeline_20250814_143546.md",
+        "./summaries/impact_assessment_20250814_143546.md"
+      ],
+      "all_formats_generated": true
+    },
+    "configuration_system": {
+      "status": "SUCCESS",
+      "required_sections": [
+        "feeds",
+        "filtering",
+        "scraping",
+        "relevancy",
+        "grouping",
+        "summarization"
+      ],
+      "present_sections": [
+        "feeds",
+        "filtering",
+        "scraping",
+        "relevancy",
+        "grouping",
+        "summarization"
+      ],
+      "sections_complete": 1.0,
+      "feeds_configured": 2,
+      "feed_configs_valid": true,
+      "time_filtering_configured": true,
+      "summary_formats_configured": 4,
+      "has_multiple_formats": true,
+      "configuration_flexible": true
+    },
+    "cost_efficiency": {
+      "status": "SUCCESS",
+      "cost_limit_configured": 0.5,
+      "estimated_cost_per_run": 0.0031999999999999997,
+      "within_budget": true,
+      "cost_efficiency_ratio": 0.0063999999999999994,
+      "estimated_items_per_run": 20,
+      "cost_breakdown": {
+        "classification_cost": 0.002,
+        "summarization_cost": 0.0012
+      }
+    }
+  }
+}
